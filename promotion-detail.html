@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chi tiết chương trình Khuyến Mãi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --void:#0a0e17; --panel:#111826; --panel-2:#161f30; --ice:#eef3fa;
+    --ash:#8b95a8; --ash-dim:#5b6577; --plasma:#00d4ff; --plasma-deep:#0080ff;
+    --line: rgba(238,243,250,0.09); --radius: 18px;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--void); color:var(--ice); font-family:'Inter',sans-serif; padding-top:100px; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 32px; }
+  h1, h2, h3 { font-family:'Space Grotesk',sans-serif; }
+  a { color:inherit; text-decoration:none; }
+
+  header { position:fixed; top:0; left:0; right:0; z-index:100; padding:22px 0; background:rgba(10,14,23,0.86); backdrop-filter:blur(14px); border-bottom:1px solid var(--line); }
+  nav { display:flex; align-items:center; justify-content:space-between; }
+  .logo { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:1.05rem; display:flex; align-items:center; gap:10px; }
+  .logo .dot { width:9px; height:9px; border-radius:50%; background:var(--plasma); box-shadow:0 0 12px var(--plasma); }
+  .nav-links { display:flex; gap:34px; font-size:.92rem; color:var(--ash); }
+  .nav-links a:hover { color:var(--ice); }
+
+  .content-box { background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:40px; margin-top:40px; margin-bottom:60px; }
+  .back-btn { display:inline-block; color:var(--plasma); font-size:.9rem; font-weight:600; margin-bottom:20px; }
+  h1 { font-size:2.2rem; font-weight:700; margin-bottom:16px; color:var(--ice); }
+  .meta-info { font-size:.85rem; color:var(--ash-dim); margin-bottom:30px; border-bottom:1px solid var(--line); padding-bottom:14px; }
+  
+  .article-body h3 { font-size:1.3rem; margin:24px 0 12px; color:var(--plasma); }
+  .article-body p { color:var(--ash); line-height:1.7; margin-bottom:16px; font-size:1rem; }
+  .article-body ul { margin-left:20px; margin-bottom:20px; color:var(--ash); line-height:1.7; }
+  .article-body li { margin-bottom:8px; }
+
+  footer{border-top:1px solid var(--line); padding:56px 0 40px; background:var(--panel); margin-top:80px;}
+  .footer-grid { display:flex; justify-content:space-between; flex-wrap:wrap; gap:40px; margin-bottom:40px; }
+  .footer-col h4 { font-size:.82rem; color:var(--ash-dim); margin-bottom:16px; font-family:monospace; }
+  .footer-col a { display:block; font-size:.88rem; color:var(--ash); margin-bottom:10px; }
+  .footer-bottom { display:flex; justify-content:space-between; color:var(--ash-dim); font-size:.8rem; border-top:1px solid var(--line); padding-top:24px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="logo" onclick="window.location.href='index.html'" style="cursor:pointer;"><span class="dot"></span>PlayStation®5</div>
+      <div class="nav-links">
+        <a href="index.html">Trang chủ</a>
+        <a href="products.html">Sản phẩm</a>
+        <a href="promotions.html">Khuyến mãi</a>
+        <a href="contact.html">Liên hệ</a>
+        <a href="auth.html">Tài khoản</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="content-box">
+    <a href="promotions.html" class="back-btn">← Quay lại danh sách khuyến mãi</a>
+    <h1>Sắm PS5 - Tặng Ngay Đĩa Game Độc Quyền Tự Chọn</h1>
+    <div class="meta-info">Thời gian áp dụng: Từ nay đến hết 31/08/2026 | Đối tượng: Mọi khách hàng mua mới</div>
+    
+    <div class="article-body">
+      <p>Để chào mừng mùa hè bùng nổ cùng thế hệ máy chơi game hàng đầu, hệ thống hân hạnh mang tới chương trình tri ân hấp dẫn nhất dành riêng cho các tín đồ PlayStation 5.</p>
+      
+      <h3>1. Chi tiết quà tặng</h3>
+      <p>Khi hoàn tất thanh toán sản phẩm máy chơi game PlayStation®5 Standard Edition (Bản ổ đĩa), khách hàng sẽ được tặng kèm một trong các tựa đĩa game AAA đỉnh cao hoàn toàn miễn phí:</p>
+      <ul>
+        <li>Marvel's Spider-Man 2 (Bản đĩa Standard PS5 chính hãng)</li>
+        <li>God of War Ragnarök (Bản đĩa Standard PS5 chính hãng)</li>
+        <li>EA Sports FC 26 (Khi có hàng sớm nhất)</li>
+      </ul>
+
+      <h3>2. Điều kiện tham gia áp dụng</h3>
+      <p>Chương trình được áp dụng cho cả hình thức mua trực tiếp tại Showroom lẫn đặt mua trực tuyến thông qua hệ thống website chính thức. Không giới hạn số lượng quà tặng kèm trên mỗi hóa đơn máy.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>SẢN PHẨM</h4>
+        <a href="products.html">PS5 Standard</a>
+        <a href="products.html">PS5 Digital</a>
+      </div>
+      <div class="footer-col">
+        <h4>HỖ TRỢ</h4>
+        <a href="contact.html">Liên hệ tổng đài</a>
+        <a href="#">Bảo hành</a>
+      </div>
+      <div class="footer-col">
+        <h4>ƯU ĐÃI</h4>
+        <a href="promotions.html">Khuyến mãi HOT</a>
+        <a href="auth.html">Tài khoản thành viên</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PlayStation®5 Store. Nội dung mang tính chất minh họa học tập.</span>
+      <span>Sony Interactive Entertainment.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

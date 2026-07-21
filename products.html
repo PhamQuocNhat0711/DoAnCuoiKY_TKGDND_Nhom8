@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Danh mục sản phẩm PS5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --void:#0a0e17; --panel:#111826; --panel-2:#161f30; --ice:#eef3fa;
+    --ash:#8b95a8; --ash-dim:#5b6577; --plasma:#00d4ff; --plasma-deep:#0080ff;
+    --line: rgba(238,243,250,0.09); --radius: 18px;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--void); color:var(--ice); font-family:'Inter',sans-serif; padding-top:100px; }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 32px; }
+  h1, h2, h3 { font-family:'Space Grotesk',sans-serif; }
+  a { color:inherit; text-decoration:none; }
+
+  header { position:fixed; top:0; left:0; right:0; z-index:100; padding:22px 0; background:rgba(10,14,23,0.86); backdrop-filter:blur(14px); border-bottom:1px solid var(--line); }
+  nav { display:flex; align-items:center; justify-content:space-between; }
+  .logo { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:1.05rem; display:flex; align-items:center; gap:10px; }
+  .logo .dot { width:9px; height:9px; border-radius:50%; background:var(--plasma); box-shadow:0 0 12px var(--plasma); }
+  .nav-links { display:flex; gap:34px; font-size:.92rem; color:var(--ash); }
+  .nav-links a:hover { color:var(--ice); }
+
+  .page-title { margin:40px 0 20px; font-size:2.5rem; font-weight:700; }
+  
+  .products-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:30px; margin-bottom:80px; }
+  .product-card { background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:20px; transition:all .25s ease; display:flex; flex-direction:column; }
+  .product-card:hover { transform:translateY(-5px); border-color:rgba(0,212,255,0.35); }
+  .product-img { width:100%; height:220px; background:linear-gradient(135deg, var(--panel-2), #0d1420); border-radius:12px; margin-bottom:20px; display:flex; align-items:center; justify-content:center; color:var(--ash-dim); font-weight:600; }
+  .product-cat { font-size:.75rem; color:var(--plasma); text-transform:uppercase; margin-bottom:8px; }
+  .product-name { font-size:1.1rem; font-weight:600; margin-bottom:12px; line-height:1.4; height:50px; overflow:hidden; }
+  .product-price { font-family:'Space Grotesk',sans-serif; font-size:1.3rem; font-weight:700; margin-top:auto; margin-bottom:16px; }
+  .btn-view { background:var(--panel-2); border:1px solid var(--line); color:var(--ice); text-align:center; padding:12px; border-radius:999px; font-size:.9rem; font-weight:600; }
+  .btn-view:hover { background:var(--ice); color:var(--void); }
+
+  footer{border-top:1px solid var(--line); padding:56px 0 40px; background:var(--panel); margin-top:80px;}
+  .footer-grid { display:flex; justify-content:space-between; flex-wrap:wrap; gap:40px; margin-bottom:40px; }
+  .footer-col h4 { font-size:.82rem; color:var(--ash-dim); margin-bottom:16px; font-family:monospace; }
+  .footer-col a { display:block; font-size:.88rem; color:var(--ash); margin-bottom:10px; }
+  .footer-bottom { display:flex; justify-content:space-between; color:var(--ash-dim); font-size:.8rem; border-top:1px solid var(--line); padding-top:24px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="logo" onclick="window.location.href='index.html'" style="cursor:pointer;"><span class="dot"></span>PlayStation®5</div>
+      <div class="nav-links">
+        <a href="index.html">Trang chủ</a>
+        <a href="products.html">Sản phẩm</a>
+        <a href="promotions.html">Khuyến mãi</a>
+        <a href="contact.html">Liên hệ</a>
+        <a href="auth.html">Tài khoản</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1 class="page-title">Danh Mục Sản Phẩm</h1>
+  <div class="products-grid">
+    <div class="product-card">
+      <div class="product-img">
+  <img src="image/ps5-standard edition.png" alt="PS5 Standard" style="width: 100%; height: 100%; object-fit: contain; padding: 10px;">
+</div>
+      <div class="product-cat">Máy PS5</div>
+      <div class="product-name">PlayStation®5 Console (Bản Ổ Đĩa)</div>
+      <div class="product-price">14.990.000₫</div>
+      <a href="product-detail.html" class="btn-view">Xem chi tiết</a>
+    </div>
+    <div class="product-card">
+      <div class="product-img">
+  <img src="image/playstation 5 digital edition.png" alt="PS5 Digital" style="width: 100%; height: 100%; object-fit: contain; padding: 10px;">
+</div>
+      <div class="product-cat">Máy PS5</div>
+      <div class="product-name">PlayStation®5 Digital Edition</div>
+      <div class="product-price">12.990.000₫</div>
+      <a href="product-detail.html" class="btn-view">Xem chi tiết</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>SẢN PHẨM</h4>
+        <a href="products.html">PS5 Standard</a>
+        <a href="products.html">PS5 Digital</a>
+      </div>
+      <div class="footer-col">
+        <h4>HỖ TRỢ</h4>
+        <a href="contact.html">Liên hệ tổng đài</a>
+        <a href="#">Bảo hành</a>
+      </div>
+      <div class="footer-col">
+        <h4>ƯU ĐÃI</h4>
+        <a href="promotions.html">Khuyến mãi HOT</a>
+        <a href="auth.html">Tài khoản thành viên</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PlayStation®5 Store. Nội dung mang tính chất minh họa học tập.</span>
+      <span>Sony Interactive Entertainment.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
